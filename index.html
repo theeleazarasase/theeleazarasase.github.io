@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eleazar Asase</title>
+<meta name="description" content="Eleazar Asase, mechanical engineering student at Michigan State University. Robot hands, mechanism–controller co-design, human-in-the-loop robotics.">
+<link rel="stylesheet" href="style.css?v=2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://theeleazarasase.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eleazar Asase · Robot hands and mechanism–controller co-design">
+<meta property="og:description" content="Mechanical engineering student at Michigan State University studying how few motors a dexterous hand needs. Applying to robotics PhD programs for Fall 2027.">
+<meta property="og:url" content="https://theeleazarasase.github.io/">
+<meta property="og:image" content="https://theeleazarasase.github.io/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050505">
+</head>
+<body>
+<div class="wrap">
+
+<nav class="glass">
+  <a class="name" href="#">Eleazar Asase</a>
+  <a href="#about">About</a>
+  <a href="#research">Research</a>
+  <a href="#sim">Simulation</a>
+  <a href="#cv">CV</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header class="intro card glass">
+  <img src="img/portrait.jpg" alt="Portrait of Eleazar Asase" width="560" height="700">
+  <div>
+    <h1>Eleazar Asase</h1>
+    <p class="sub">Mechanical Engineering (Honors), Michigan State University</p>
+    <p>I study how robots and people can learn and work together with the human in the loop, and how a robot's mechanism and controller can share the work, so fewer motors and compliant hands do more.</p>
+    <p>I am applying to robotics PhD programs for Fall 2027.</p>
+    <p class="links" id="contact">
+      <a href="mailto:asaseele@msu.edu">asaseele@msu.edu</a><a href="https://www.linkedin.com/in/theeleazarasase">LinkedIn</a><a href="https://github.com/theeleazarasase">GitHub</a><a href="cv.pdf">CV (PDF)</a>
+    </p>
+  </div>
+</header>
+
+<section id="about">
+  <h2>Research question</h2>
+  <div class="card glass prose">
+    <p>Dexterous robot hands usually get their skill from many motors and a lot of control. I want to know how much of that work the hand's mechanism can carry instead. On my hand, extraHand, the same three tendon-driven fingers can run on six, four, three or one motor. That turns "how many motors does dexterity need?" into a variable I can change on one piece of hardware.</p>
+    <p>So far my answers come from simulation. An analytic screen of 4,087 motor-sharing designs shows that one- or two-motor wirings cannot turn an object in hand without a clutch or cam. In a 675-trial grasp study, compliant tendon-driven hands held 90–92% of grasps, against 77% for a fully actuated hand. But compliance also means my rigid-contact model can't fully predict what the hand will do. Closing that gap between model and hand, and testing it on the real prototype, is what I want to do in a PhD.</p>
+  </div>
+</section>
+
+<section id="news">
+  <h2>News</h2>
+  <div class="card glass">
+  <ul class="news">
+    <li><span>Dec 2026</span>Applying to robotics PhD programs for Fall 2027.</li>
+    <li><span>Nov 2026</span>Printing and assembling the extraHand hardware prototype.</li>
+    <li><span>Oct 2026</span>Student staff at the Bay Area Robotics Symposium (BARS), UC Berkeley.</li>
+    <li><span>Oct 2026</span>Started extraHand with Xiaobo Tan and Hamidreza Modares.</li>
+    <li><span>Mar 2026</span>Founded Spartan Autonomous Robotics at Michigan State.</li>
+  </ul>
+  </div>
+</section>
+
+<section id="research">
+  <h2>Research</h2>
+  <div class="card glass">
+
+  <div class="item">
+    <img src="img/t-extrahand.jpg" alt="extraHand CAD grasping a ball palm-down" width="640" height="480">
+    <div>
+      <h3>extraHand: how few motors does a dexterous hand need?</h3>
+      <p class="meta">With Xiaobo Tan and Hamidreza Modares · 2026–</p>
+      <p>A three-finger tendon-driven hand whose actuation swaps from six motors to one. In simulation, compliant designs held 90–92% of grasps versus 77% for a fully actuated hand. The hardware prototype is being assembled; hardware tests are next.</p>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="img/t-soft.jpg" alt="Cast soft actuator curling under pressure" width="640" height="480">
+    <div>
+      <h3>Soft actuators for an underwater gripper</h3>
+      <p class="meta">Lin Research Group, Shaoting Lin · 2025–26</p>
+      <p>Molded EcoFlex PneuNet actuators and hydrogel prototypes, and modeled the finger to size its drive pressure and fatigue life.</p>
+      <p class="credit">Photo: Lin Research Group</p>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="img/t-arm.jpg" alt="MuJoCo render of the 6-DOF arm with graphite covers and papaya accent" width="640" height="480">
+    <div>
+      <h3>6-DOF arm and MuJoCo digital twin</h3>
+      <p class="meta">Advised by Bircan Bugdayci · 2026–</p>
+      <p>The arm that will carry extraHand. Model-based compensation cut simulated tracking error from 63 mm to 0.3 mm RMS.</p>
+      <p class="credit">MuJoCo render</p>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="img/t-tai.jpg" alt="Magnetic-plucking energy harvester test rig" width="640" height="480">
+    <div>
+      <h3>Magnetic-plucking energy harvester</h3>
+      <p class="meta">Wei-Che Tai's lab, student lead · 2023–25</p>
+      <p>Built and ran the test rig for a rotary piezoelectric harvester. Fixture redesigns cut manufacturing error by about 30%.</p>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="img/t-sar.jpg" alt="CAD render of the Wonder 2.0 quadruped with arm dock" width="640" height="480">
+    <div>
+      <h3>Spartan Autonomous Robotics</h3>
+      <p class="meta">Founder and President · 2026–</p>
+      <p>A 40+ student robotics organization. Our current robot, Wonder 2.0, is a quadruped designed in simulation before it is built.</p>
+      <p class="credit">CAD render, Wonder 2.0</p>
+    </div>
+  </div>
+  </div>
+</section>
+
+<section id="sim">
+  <h2>Simulation</h2>
+  <div class="clips">
+    <figure class="clip glass">
+      <video src="media/extrahand-a6-gait.mp4" poster="media/extrahand-a6-gait.jpg" autoplay muted loop playsinline preload="metadata" aria-label="extraHand six-motor hand rotating a ball palm-down in MuJoCo"></video>
+      <p><strong>extraHand, six motors.</strong> A scripted gait turns a 54 mm sphere palm-down. MuJoCo.</p>
+    </figure>
+    <figure class="clip glass">
+      <video src="media/arm-demo.mp4" poster="media/arm-demo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="6-DOF arm picking a tangerine and dropping it in a bowl in MuJoCo"></video>
+      <p><strong>6-DOF arm.</strong> Pick and place with a Model O hand, driven by the arm's own controller. MuJoCo.</p>
+    </figure>
+    <figure class="clip glass">
+      <video src="media/hydrogel-fe.mp4" poster="media/hydrogel-fe.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Finite-element section of a soft finger bending under pressure"></video>
+      <p><strong>Underwater gripper finger.</strong> FE section bending as drive pressure rises.<span class="tag">Design + simulation</span></p>
+    </figure>
+    <figure class="clip glass">
+      <video src="media/wonder2-door.mp4" poster="media/wonder2-door.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Wonder 2.0 quadruped opening a door with its arm in MuJoCo"></video>
+      <p><strong>Wonder 2.0.</strong> The quadruped walks up, works the lever, and pushes the door open. MuJoCo.</p>
+    </figure>
+  </div>
+</section>
+
+<section id="cv">
+  <h2>CV</h2>
+  <div class="card glass">
+  <p class="cvlink"><a href="cv.pdf">Full CV (PDF)</a></p>
+  <table class="cv">
+    <tr class="grp"><td colspan="2">Education</td></tr>
+    <tr><td>2027</td><td>B.S. Mechanical Engineering (Honors), <span>Michigan State University</span></td></tr>
+    <tr class="grp"><td colspan="2">Industry</td></tr>
+    <tr><td>2026</td><td>CAD Engineering Intern, <span>Saylor Beall Manufacturing</span></td></tr>
+    <tr><td>2025</td><td>Manufacturing Engineering Intern, <span>Shape Corp</span></td></tr>
+    <tr class="grp"><td colspan="2">Presentations</td></tr>
+    <tr><td>2025</td><td>Poster, University Undergraduate Research and Arts Forum (UURAF), <span>Michigan State University</span></td></tr>
+    <tr class="grp"><td colspan="2">Honors</td></tr>
+    <tr><td>2026</td><td>Student staff, Bay Area Robotics Symposium, <span>UC Berkeley</span></td></tr>
+    <tr><td>2025</td><td>Michigander Scholar</td></tr>
+    <tr><td>2024</td><td>Consumers Energy Award, <span>Dean's Showcase</span></td></tr>
+    <tr><td>Debate</td><td>Two junior varsity tournament championships and speaker awards, <span>MSU Debate</span></td></tr>
+  </table>
+  </div>
+</section>
+
+<footer>© 2026 Eleazar Asase</footer>
+</div>
+<script>
+  // Respect visitors who ask for less motion: stop the looping clips.
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+  }
+</script>
+</body>
+</html>
