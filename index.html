@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eleazar Asase</title>
-<meta name="description" content="Eleazar Asase, Michigan State University. Robotics and advanced manufacturing: robot hands, physics simulation, and robotic manufacturing cells.">
+<meta name="description" content="Eleazar Asase, Michigan State University. Robotics and advanced manufacturing: robot hands, legged robots, physics simulation, and robotic manufacturing cells.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=9">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://theeleazarasase.github.io/">
 <meta property="og:type" content="website">
@@ -27,6 +27,7 @@
 </header>
 <nav class="pill">
     <a href="#about">About</a>
+    <a href="#wonder">Wonder</a>
     <a href="#news">News</a>
     <a href="#research">Research</a>
     <a href="#sim">Simulation</a>
@@ -37,18 +38,30 @@
 <section id="about">
   <h2>About Me</h2>
   <img class="portrait" src="img/portrait.jpg" alt="Portrait of Eleazar Asase" width="560" height="700">
-  <p>I am a senior in Mechanical Engineering (Honors), Computational Design concentration, at Michigan State University. I design, simulate and build robots: in research, a minimally actuated robot hand with Xiaobo Tan and Hamidreza Modares; in industry, robotic welding cells, fixtures and production drawings.</p>
-  <p>Dexterous robot hands usually get their skill from many motors and a lot of control. I want to know how much of that work the hand's mechanism can carry instead. On my hand, extraHand, the same three tendon-driven fingers can run on six, four, three or one motor. That turns "how many motors does dexterity need?" into a variable I can change on one piece of hardware.</p>
-  <p>So far my answers come from simulation. An analytic screen of 4,087 motor-sharing designs shows that one- or two-motor wirings cannot turn an object in hand without a clutch or cam. In a 675-trial grasp study, compliant tendon-driven hands held 90–92% of grasps, against 77% for a fully actuated hand. But compliance also means my rigid-contact model can't fully predict what the hand will do. Closing that gap between model and hand, and testing it on the real prototype, is the work I want to keep doing.</p>
+  <p>When Wonder 2.0 first stood on its own, we had finally brought the mechanical, electrical, and software subsystems together on one machine. As technical program manager for Spartan Autonomous Robotics, the 40+ student robotics organization I founded at Michigan State, I led the quadruped from simulation through build planning and hardware integration.</p>
+  <p>That work sharpened a question I had already met in manipulation. A controller can command a foot or a fingertip to follow a path, yet the motion that occurs depends on the structure transmitting the command and the contact it makes with the world. I want to predict which effects the mechanism will handle, which require feedback, and how to validate that division before committing to hardware.</p>
+  <p>In research, I study that question in robot hands. On extraHand, with Xiaobo Tan and Hamidreza Modares, the same three tendon-driven fingers run on six, four, three or one motor, so actuation becomes a variable I can change on one piece of hardware. In 675 randomized simulation trials, compliant designs held 90–92% of grasps against 77% for a fully actuated hand. In industry, I have met the same gap between model and machine on the factory floor: robotic welding cells, weld fixtures, and production drawings a shop can build from. I am a senior in Mechanical Engineering (Honors), Computational Design concentration.</p>
 
   <h2 id="contact">Contact</h2>
-  <p class="contact"><a href="mailto:asaseele@msu.edu">asaseele@msu.edu</a> · <a href="https://www.linkedin.com/in/theeleazarasase">LinkedIn</a> · <a href="https://github.com/theeleazarasase">GitHub</a> · <a href="cv.pdf">CV (PDF)</a></p>
+  <p class="contact"><a href="mailto:asaseele@msu.edu">asaseele@msu.edu</a> · <a href="https://www.linkedin.com/in/theeleazarasase">LinkedIn</a> · <a href="https://github.com/theeleazarasase">GitHub</a> · <a href="https://www.youtube.com/@msu_sar">Team YouTube</a> · <a href="cv.pdf">CV (PDF)</a></p>
+</section>
+
+<section id="wonder">
+  <h2>Wonder 2.0</h2>
+  <p class="meta">Spartan Autonomous Robotics · Founder and Technical Program Manager · 2026–</p>
+  <figure class="video">
+    <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/muHyrxiFiAM?rel=0" title="Wonder 2.0 First Trial Walking" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <figcaption><strong>First trial walking.</strong> Wonder 2.0 runs its first walking policy on all four legs. <a href="https://youtu.be/muHyrxiFiAM">Watch on YouTube</a>.</figcaption>
+  </figure>
+  <p>A 12-joint quadruped designed in CAD and MuJoCo before it was built. In December 2026 it stood at MSU Design Day, and days later it walked.</p>
 </section>
 
 <section id="news">
   <h2>News</h2>
   <div>
   <ul class="news">
+    <li><span>Dec 2026</span>Wonder 2.0 runs its first walking policy on all four legs.</li>
+    <li><span>Dec 2026</span>Wonder 2.0 presented at MSU Design Day.</li>
     <li><span>Nov 2026</span>Printing and assembling the extraHand hardware prototype.</li>
     <li><span>Oct 2026</span>Student staff at the Bay Area Robotics Symposium (BARS), UC Berkeley.</li>
     <li><span>Oct 2026</span>Started extraHand with Xiaobo Tan and Hamidreza Modares.</li>
@@ -103,8 +116,8 @@
     <img src="img/t-sar.jpg" alt="CAD render of the Wonder 2.0 quadruped with arm dock" width="640" height="480">
     <div>
       <h3>Spartan Autonomous Robotics</h3>
-      <p class="meta">Founder and President · 2026–</p>
-      <p>A 40+ student robotics organization. Our current robot, Wonder 2.0, is a quadruped designed in simulation before it is built.</p>
+      <p class="meta">Founder and Technical Program Manager · 2026–</p>
+      <p>A 40+ student robotics organization. Our current robot, Wonder 2.0, is a quadruped designed in simulation before it was built, and it now walks on hardware.</p>
       <p class="credit">CAD render, Wonder 2.0</p>
     </div>
   </div>
@@ -138,7 +151,7 @@
   <div>
   <p class="lede">Most of my industry work has been on the factory floor: keeping robotic cells running, designing the fixtures that make parts repeatable, and turning legacy hardware into drawings a shop can build from.</p>
   <ul class="mfg">
-    <li><h3>Robotic welding cells</h3><p class="meta">Manufacturing Engineering Intern, Shape Corp · 2025</p><p>Supported four robotic welding cells through root-cause analysis and SPC reviews; corrective actions sustained 89–92% OEE. Designed and prototyped weld fixtures, and worked on Lean part flow between operators and cells.</p></li>
+    <li><h3>Robotic welding cells</h3><p class="meta">Manufacturing Engineering Intern, Shape Corp · 2025</p><p>Supported robotic welding cells through root-cause analysis and SPC reviews; corrective actions sustained 89–92% OEE and cut unplanned downtime by 15%. Designed and released weld fixtures, with DFM reviews that raised first-pass weld quality by 12%, and worked on Lean part flow between operators and cells.</p></li>
     <li><h3>Legacy hardware to production drawings</h3><p class="meta">CAD Engineering Intern, Saylor Beall Manufacturing · 2026</p><p>Rebuilt 30+ machined compressor parts as production-ready SolidWorks models and drawings, resolving mismatches between old drawings and real parts through plant-floor measurement and work with machinists.</p></li>
     <li><h3>Fixtures for a test rig</h3><p class="meta">Wei-Che Tai's lab · 2023–25</p><p>Redesigned mill and weld fixtures for an energy-harvester rig, cutting manufacturing error by about 30%.</p></li>
     <li><h3>Molding soft actuators</h3><p class="meta">Lin Research Group · 2025–26</p><p>Designed SolidWorks molds and cast EcoFlex actuators in two stages with a strain limiter.</p></li>
@@ -154,16 +167,19 @@
   <table class="cv">
     <tr class="grp"><td colspan="2">Education</td></tr>
     <tr><td>2027</td><td>B.S. Mechanical Engineering (Honors), Computational Design concentration, <span>Michigan State University</span></td></tr>
+    <tr class="grp"><td colspan="2">Leadership</td></tr>
+    <tr><td>2026–</td><td>Founder and Technical Program Manager, <span>Spartan Autonomous Robotics</span></td></tr>
     <tr class="grp"><td colspan="2">Industry</td></tr>
     <tr><td>2026</td><td>CAD Engineering Intern, <span>Saylor Beall Manufacturing</span></td></tr>
     <tr><td>2025</td><td>Manufacturing Engineering Intern, <span>Shape Corp</span></td></tr>
     <tr class="grp"><td colspan="2">Presentations</td></tr>
+    <tr><td>2026</td><td>Wonder 2.0 quadruped, <span>MSU Design Day</span></td></tr>
     <tr><td>2025</td><td>Poster, University Undergraduate Research and Arts Forum (UURAF), <span>Michigan State University</span></td></tr>
     <tr class="grp"><td colspan="2">Honors</td></tr>
     <tr><td>2026</td><td>Student staff, Bay Area Robotics Symposium, <span>UC Berkeley</span></td></tr>
     <tr><td>2025</td><td>Michigander Scholar</td></tr>
     <tr><td>2024</td><td>Consumers Energy Award, <span>Dean's Showcase</span></td></tr>
-    <tr><td>Debate</td><td>Two junior varsity tournament championships and speaker awards, <span>MSU Debate</span></td></tr>
+    <tr><td>Debate</td><td>Two junior varsity tournament championships with MSU Debate, plus speaker awards</td></tr>
   </table>
   </div>
 </section>
