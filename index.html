@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://theeleazarasase.github.io/">
 <meta property="og:type" content="website">
@@ -28,6 +28,7 @@
 <nav class="pill">
     <a href="#about">About</a>
     <a href="#wonder">Wonder</a>
+    <a href="#extrahand">extraHand</a>
     <a href="#news">News</a>
     <a href="#research">Research</a>
     <a href="#sim">Simulation</a>
@@ -54,6 +55,16 @@
     <figcaption><strong>First trial walking.</strong> Wonder 2.0 runs its first walking policy on all four legs. <a href="https://youtu.be/muHyrxiFiAM">Watch on YouTube</a>.</figcaption>
   </figure>
   <p>A 12-joint quadruped designed in CAD and MuJoCo before it was built. In December 2026 it stood, passed its foot-placement test, and walked on hardware.</p>
+</section>
+
+<section id="extrahand">
+  <h2>extraHand V2</h2>
+  <p class="meta">With Xiaobo Tan and Hamidreza Modares · 2026–</p>
+  <figure class="video">
+    <div class="frame"><video src="media/extrahand-v2-side-by-side.mp4" poster="media/extrahand-v2-side-by-side.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="The real extraHand V2 gripping a red ball, beside the control screen recorded at the same moment"></video></div>
+    <figcaption><strong>The real hand and my control screen, at the same moment.</strong> Blue shows where the simulation and the hand's own motor readings disagree.</figcaption>
+  </figure>
+  <p>How few motors does a robot hand need? My first answer is three: three identical fingers, one motor each. I designed, printed and built the hand, and wrote its control software in Rust. In its first bench test it held a ball in 20 of 20 grasps palm up and 8 of 10 palm down. <a href="https://github.com/theeleazarasase/ExtraHand">Design files</a>.</p>
 </section>
 
 <section id="news">
