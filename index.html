@@ -40,7 +40,7 @@
   <img class="portrait" src="img/portrait.jpg" alt="Portrait of Eleazar Asase" width="560" height="700">
   <p>When Wonder 2.0 first stood on its own, we had finally brought the mechanical, electrical, and software subsystems together on one machine. As technical program manager for Spartan Autonomous Robotics, the 40+ student robotics organization I founded at Michigan State, I led the quadruped from simulation through build planning and hardware integration.</p>
   <p>That work sharpened a question I had already met in manipulation. A controller can command a foot or a fingertip to follow a path, yet the motion that occurs depends on the structure transmitting the command and the contact it makes with the world. I want to predict which effects the mechanism will handle, which require feedback, and how to validate that division before committing to hardware.</p>
-  <p>In research, I study that question in robot hands. On extraHand, with Xiaobo Tan and Hamidreza Modares, the same three tendon-driven fingers run on six, four, three or one motor, so actuation becomes a variable I can change on one piece of hardware. In 675 randomized simulation trials, compliant designs held 90–92% of grasps against 77% for a fully actuated hand. In industry, I have met the same gap between model and machine on the factory floor: robotic welding cells, weld fixtures, and production drawings a shop can build from. I am a senior in Mechanical Engineering (Honors), Computational Design concentration.</p>
+  <p>In research, I study that question in robot hands. On extraHand, with Xiaobo Tan and Hamidreza Modares, I first simulated the same three tendon-driven fingers on six, four, three and one motor. In 675 randomized trials, compliant designs held 90–92% of grasps against 77% for a fully actuated hand. I then designed, printed and built a three-motor hand with linkage-driven fingers. In its first bench test it held a ball in 20 of 20 grasps palm up and 8 of 10 palm down. In industry, I have met the same gap between model and machine on the factory floor: robotic welding cells, weld fixtures, and production drawings a shop can build from. I am a senior in Mechanical Engineering (Honors), Computational Design concentration.</p>
 
   <h2 id="contact">Contact</h2>
   <p class="contact"><a href="mailto:asaseele@msu.edu">asaseele@msu.edu</a> · <a href="https://www.linkedin.com/in/theeleazarasase">LinkedIn</a> · <a href="https://github.com/theeleazarasase">GitHub</a> · <a href="https://www.youtube.com/@msu_sar">Team YouTube</a> · <a href="cv.pdf">CV (PDF)</a></p>
@@ -60,8 +60,9 @@
   <h2>News</h2>
   <div>
   <ul class="news">
+    <li><span>Dec 2026</span>extraHand is built, and holds a ball in 20 of 20 grasps palm up. <a href="https://youtu.be/Z970SfH8kLs">Watch the film</a>.</li>
     <li><span>Dec 2026</span>Wonder 2.0 runs its first walking policy on all four legs.</li>
-    <li><span>Nov 2026</span>Printing and assembling the extraHand hardware prototype.</li>
+    <li><span>Nov 2026</span>Started printing parts for the extraHand prototype.</li>
     <li><span>Oct 2026</span>Student staff at the Bay Area Robotics Symposium (BARS), UC Berkeley.</li>
     <li><span>Oct 2026</span>Started extraHand with Xiaobo Tan and Hamidreza Modares.</li>
     <li><span>Mar 2026</span>Founded Spartan Autonomous Robotics at Michigan State.</li>
@@ -74,11 +75,11 @@
   <div>
 
   <div class="item">
-    <img src="img/t-extrahand.jpg" alt="extraHand CAD grasping a ball palm-down" width="640" height="480">
+    <img src="img/t-extrahand-built.jpg" alt="The 3D-printed extraHand holding a red ball in three black fingers" width="640" height="480">
     <div>
       <h3>extraHand: how few motors does a dexterous hand need?</h3>
       <p class="meta">With Xiaobo Tan and Hamidreza Modares · 2026–</p>
-      <p>A three-finger tendon-driven hand whose actuation swaps from six motors to one. In simulation, compliant designs held 90–92% of grasps versus 77% for a fully actuated hand. The hardware prototype is being assembled; hardware tests are next.</p>
+      <p>A 3D-printed hand with three linkage-driven fingers and one motor per finger. Each finger module swaps out with one hex key. On the bench it held a ball in 20 of 20 grasps palm up (3 s each) and 8 of 10 palm down (10 s each). Turning an object in the hand is next. <a href="https://youtu.be/Z970SfH8kLs">Film</a> · <a href="https://github.com/theeleazarasase/ExtraHand">Design files</a></p>
     </div>
   </div>
 
@@ -128,7 +129,7 @@
   <div class="clips">
     <figure class="clip">
       <video src="media/extrahand-a6-gait.mp4" poster="media/extrahand-a6-gait.jpg" autoplay muted loop playsinline preload="metadata" aria-label="extraHand six-motor hand rotating a ball palm-down in MuJoCo"></video>
-      <p><strong>extraHand, six motors.</strong> A scripted gait turns a 54 mm sphere palm-down. MuJoCo.</p>
+      <p><strong>extraHand, earlier six-motor design.</strong> A scripted gait turns a 54 mm sphere palm-down. MuJoCo.</p>
     </figure>
     <figure class="clip">
       <video src="media/arm-demo.mp4" poster="media/arm-demo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="6-DOF arm picking a tangerine and dropping it in a bowl in MuJoCo"></video>
